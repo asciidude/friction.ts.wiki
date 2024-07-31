@@ -1,1 +1,1 @@
-created with 💗 by asciidude
+created with 💗 by asciidude, licensed under the MIT license
