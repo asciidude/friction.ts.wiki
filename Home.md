@@ -3,4 +3,4 @@
 Welcome to the friction.ts wiki!
 
 Table of Contents
-* Nothing yet
+* [Client](https://github.com/asciidude/friction.ts/wiki/Client)
